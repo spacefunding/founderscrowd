@@ -1,0 +1,37 @@
+{
+  "_comment": "Jose Ruiz (CEO & Founder, FoundersCrowd) positioning brief. Validate with: python3 .claude/skills/linkedin-strategy/scripts/positioning_brief.py --input content/linkedin/positioning_brief.json --output human. Review quarterly, not weekly.",
+  "objective": "thought-leadership",
+  "audience": "seed-to-Series-A founders raising $250K-$5M outside the top-tier VC circuit (including sports clubs and community brands), and the first-time and everyday investors who want access to private startup deals but are not in a fund",
+  "pillars": [
+    {
+      "name": "Raising capital without gatekeepers",
+      "why_you": "José built and sold an ecommerce business, then ran Space Funding and helped startups raise from thousands of investors across multiple platforms",
+      "proof": "FoundersCrowd has helped companies raise over $210M (why-founderscrowd page)",
+      "share": 40
+    },
+    {
+      "name": "Private markets explained for everyday investors",
+      "why_you": "José sees how first-time investors actually behave inside an investment checkout, not in theory",
+      "proof": "the e-commerce style investor flow FoundersCrowd runs for every raise",
+      "share": 30
+    },
+    {
+      "name": "Fans as investors: sports and community rounds",
+      "why_you": "FoundersCrowd Sports has worked with clubs such as Caledonian Braves, Watford, NK Tabor and Carrick Rangers",
+      "proof": "club list on the FoundersCrowd Sports page",
+      "share": 20
+    },
+    {
+      "name": "Founder field notes (exits, M&A, building in public)",
+      "why_you": "unproven on LinkedIn; testing whether the audience wants the M&A and founder-life angle",
+      "proof": "",
+      "share": 10
+    }
+  ],
+  "exclusions": [
+    "investment advice or return promises on specific offerings - securities rules, and it erodes trust",
+    "generic AI hype with no link to capital raising - no edge there",
+    "dunking on named competitors or other founders' failed raises",
+    "hustle-culture motivation posts with no specific lesson"
+  ]
+}
