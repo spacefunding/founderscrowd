@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Founderscrowds Premium — Meta ads preview</title>
+<style>
+  :root { --bg: #F7F6F3; --ink: #141414; --muted: #6E6B64; --card: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #141414; --ink: #F7F6F3; --muted: #A9A69F; --card: #1E1D1B; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, sans-serif; padding: 32px 16px; }
+  h1 { font-family: Georgia, serif; margin: 0 0 4px; } h2 { font-family: Georgia, serif; margin: 40px 0 12px; }
+  p { color: var(--muted); margin: 0 0 16px; }
+  .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  figure { margin: 0; background: var(--card); border-radius: 16px; padding: 12px; }
+  figure img, figure video { width: 100%; border-radius: 10px; display: block; }
+  figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; word-break: break-all; }
+</style>
+</head>
+<body>
+<h1>Founderscrowds Premium · Meta ads</h1>
+<p>3 static ads (4:5 feed + 9:16 Stories) and 3 Reels (9:16). Copy is in copy.md.</p>
+
+<h2>Feed · 1080×1350</h2>
+<div class="row">
+  <figure><img src="out/ads/ad-a-invite-only-feed-1080x1350.png" alt="Ad A feed"><figcaption>ad-a-invite-only-feed</figcaption></figure>
+  <figure><img src="out/ads/ad-b-one-bad-deal-feed-1080x1350.png" alt="Ad B feed"><figcaption>ad-b-one-bad-deal-feed</figcaption></figure>
+  <figure><img src="out/ads/ad-c-one-app-feed-1080x1350.png" alt="Ad C feed"><figcaption>ad-c-one-app-feed</figcaption></figure>
+</div>
+
+<h2>Stories · 1080×1920</h2>
+<div class="row">
+  <figure><img src="out/ads/ad-a-invite-only-story-1080x1920.png" alt="Ad A story"><figcaption>ad-a-invite-only-story</figcaption></figure>
+  <figure><img src="out/ads/ad-b-one-bad-deal-story-1080x1920.png" alt="Ad B story"><figcaption>ad-b-one-bad-deal-story</figcaption></figure>
+  <figure><img src="out/ads/ad-c-one-app-story-1080x1920.png" alt="Ad C story"><figcaption>ad-c-one-app-story</figcaption></figure>
+</div>
+
+<h2>Reels · 1080×1920</h2>
+<div class="row">
+  <figure><video src="out/reels/reel-1-invite-only.mp4" controls muted loop playsinline></video><figcaption>reel-1-invite-only · 18s</figcaption></figure>
+  <figure><video src="out/reels/reel-2-check-a-deal.mp4" controls muted loop playsinline></video><figcaption>reel-2-check-a-deal · 20s</figcaption></figure>
+  <figure><video src="out/reels/reel-3-pays-for-itself.mp4" controls muted loop playsinline></video><figcaption>reel-3-pays-for-itself · 19s</figcaption></figure>
+</div>
+</body>
+</html>

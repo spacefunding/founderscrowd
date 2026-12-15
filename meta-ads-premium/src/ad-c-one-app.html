@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ad C: Private markets in one app</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  .ad { width: 1080px; height: 1350px; padding: 64px 72px 56px; display: flex; flex-direction: column; gap: 22px; background: var(--cream); overflow: hidden; }
+  h1 { font-family: "Source Serif 4"; font-weight: 700; font-size: 76px; line-height: 1.02; letter-spacing: -.02em; }
+  .proof { font-size: 26px; color: var(--grey); font-weight: 500; }
+  .proof b { color: var(--ink); }
+  .collage { position: relative; padding-bottom: 70px; }
+  .collage .a { width: 70%; }
+  .collage .b { position: absolute; right: 0; bottom: 0; width: 42%; }
+  .feat { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 28px; }
+  .feat div { display: flex; gap: 16px; align-items: flex-start; }
+  .feat svg { flex: none; margin-top: 2px; }
+  .feat b { display: block; font-size: 27px; font-weight: 700; }
+  .feat span { font-size: 23px; color: var(--grey); line-height: 1.3; }
+  .grow { flex: 1; }
+  .was { text-decoration: line-through; color: var(--grey-dk); font-family: "Inter"; font-weight: 500; font-size: 32px; margin-right: 12px; }
+  body.story .ad { height: 1920px; padding: 230px 72px 340px; gap: 30px; }
+  body.story .collage .a { width: 76%; }
+  body.story h1 { font-size: 92px; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="kicker">Founderscrowds Premium</div>
+  <h1>Private markets,<br>in one app.</h1>
+  <div class="proof">From the newsletter read by <b>60,000+ investors &amp; founders</b></div>
+  <div class="collage">
+    <img class="shot a" src="../assets/shot-index-top.png" alt="Private Markets Index screen">
+    <img class="shot b" src="../assets/shot-live-sector.png" alt="Capital raised by sector chart">
+  </div>
+  <div class="cap" style="margin-top:-18px">Preview · sample data</div>
+  <div class="feat">
+    <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#A5520F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-6"/></svg><p><b>Private Markets Index</b><span>Top 1,000 private companies, updated daily</span></p></div>
+    <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#A5520F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h13l-3-3"/><path d="M17 17H4l3 3"/></svg><p><b>Live transactions</b><span>Rounds, tenders &amp; secondaries as reported</span></p></div>
+    <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#A5520F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.9L19 9.7l-5.2 1.8L12 16.4l-1.8-4.9L5 9.7l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg><p><b>AI analyst</b><span>Ask about any company or deal</span></p></div>
+    <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#A5520F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><p><b>Friday Investment Memo</b><span>Deck, financials, risks &amp; our view</span></p></div>
+  </div>
+  <div class="grow"></div>
+  <div class="offer">
+    <div>
+      <div class="price"><span class="was">$220</span>$100<small>/mo</small></div>
+      <div class="terms">Founding rate, locked for life.<br>Cancel anytime · 14-day money-back guarantee</div>
+    </div>
+    <div class="btn">Join Premium →</div>
+  </div>
+  <div class="foot">
+    <img src="../assets/logo.png" alt="Founderscrowds">
+    <div class="legal">Media company, not a broker-dealer.<br>Not investment advice.</div>
+  </div>
+</div>
+<script>if (location.hash === "#story") document.body.classList.add("story");</script>
+</body>
+</html>

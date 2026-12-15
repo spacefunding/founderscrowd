@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ad A: Invite-only</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  .ad { width: 1080px; height: 1350px; padding: 64px 72px 56px; display: flex; flex-direction: column; gap: 24px; background: var(--cream); overflow: hidden; }
+  h1 { font-family: "Source Serif 4"; font-weight: 700; font-size: 70px; line-height: 1.04; letter-spacing: -.015em; }
+  h1 em { font-style: normal; color: var(--orange-ink); }
+  .sub { font-size: 32px; line-height: 1.38; color: var(--grey); max-width: 900px; }
+  .shotwrap { margin-top: 6px; }
+  .grow { flex: 1; }
+  body.story .ad { height: 1920px; padding: 230px 72px 340px; gap: 38px; }
+  body.story h1 { font-size: 86px; }
+  .shot-full { display: none; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="kicker">Founderscrowds Premium</div>
+  <h1>The best private deals used to be <em>invite&#8209;only.</em></h1>
+  <p class="sub">Premium puts the research in one app: the top 1,000 private companies, live rounds and an AI analyst.</p>
+  <div class="shotwrap">
+    <img class="shot shot-top" src="../assets/shot-index-top.png" alt="Founderscrowds app: Private Markets Index">
+    <img class="shot shot-full" src="../assets/shot-index-full.png" alt="Founderscrowds app: Private Markets Index">
+    <div class="cap">Preview · sample data</div>
+  </div>
+  <div class="grow"></div>
+  <div class="offer">
+    <div>
+      <div class="price">$100<small>/mo</small></div>
+      <div class="terms">Founding rate, locked for life. Rises to $220/mo.<br>Cancel anytime · 14-day money-back guarantee</div>
+    </div>
+    <div class="btn">Join Premium →</div>
+  </div>
+  <div class="foot">
+    <img src="../assets/logo.png" alt="Founderscrowds">
+    <div class="legal">Media company, not a broker-dealer.<br>Not investment advice.</div>
+  </div>
+</div>
+<script>if (location.hash === "#story") document.body.classList.add("story");</script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Founderscrowds Premium reel</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  html, body { width: 1080px; height: 1920px; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--cream); }
+  .scene { position: absolute; inset: 0; opacity: 0; }
+  .scene.cream { background: var(--cream); color: var(--ink); }
+  .scene.dark { background: var(--ink); color: #fff; }
+  .scene.dark::after { content: ""; position: absolute; left: -300px; right: -300px; bottom: -700px; height: 1300px; background: radial-gradient(closest-side, rgba(254,167,87,.20), rgba(254,167,87,0)); }
+  .el { position: absolute; will-change: transform, opacity; z-index: 1; }
+  .h1 { font-family: "Source Serif 4"; font-weight: 700; font-size: 118px; line-height: 1.03; letter-spacing: -.02em; }
+  .h2 { font-family: "Source Serif 4"; font-weight: 700; font-size: 84px; line-height: 1.06; letter-spacing: -.015em; }
+  .em { color: var(--orange-ink); }
+  .dark .em { color: var(--orange); }
+  .body { font-size: 42px; line-height: 1.36; color: var(--grey); }
+  .dark .body { color: var(--grey-dk); }
+  .step { font-family: "Source Serif 4"; font-weight: 700; font-size: 150px; line-height: 1; color: var(--orange); }
+  .bubble { background: #FEA757; color: #141414; font-size: 36px; font-weight: 600; padding: 26px 34px; border-radius: 30px 30px 8px 30px; box-shadow: 0 20px 50px rgba(0,0,0,.45); }
+  .row { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid rgba(20,20,20,.12); padding: 32px 0; font-size: 46px; }
+  .row b { font-family: "Source Serif 4"; font-size: 80px; }
+  .row.total { border-bottom: none; color: var(--orange-ink); }
+  .stat { display: flex; align-items: baseline; gap: 26px; padding: 22px 0; border-bottom: 2px solid rgba(255,255,255,.12); }
+  .stat b { font-family: "Source Serif 4"; font-size: 120px; color: var(--orange); min-width: 340px; }
+  .stat span { font-size: 44px; color: #fff; line-height: 1.2; }
+  .check { display: flex; gap: 24px; align-items: center; font-size: 54px; font-weight: 500; padding: 26px 0; }
+  .offerbox { background: var(--ink); color: #fff; border-radius: 36px; padding: 56px 56px 60px; box-shadow: 0 30px 80px rgba(20,20,20,.25); }
+  .offerbox .p { font-family: "Source Serif 4"; font-weight: 700; font-size: 150px; line-height: 1; }
+  .offerbox .p small { font-family: "Inter"; font-weight: 500; font-size: 52px; color: var(--grey-dk); }
+  .offerbox .t { font-size: 36px; line-height: 1.4; color: var(--grey-dk); margin-top: 22px; }
+  .pill { background: var(--orange); color: var(--ink); font-weight: 700; font-size: 44px; border-radius: 999px; padding: 30px 48px; display: inline-block; }
+  #bar { position: absolute; left: 0; top: 0; height: 10px; background: var(--orange); z-index: 5; }
+</style>
+</head>
+<body>
+<div id="stage"><div id="bar"></div></div>
+<script src="reels.js"></script>
+<script>
+  // Deterministic frame engine: render(t) positions everything for time t (seconds).
+  const REEL = REELS[new URLSearchParams(location.search).get("id")];
+  const stage = document.getElementById("stage");
+  const ease = (x) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
+  const nodes = [];
+  REEL.scenes.forEach((sc) => {
+    const s = document.createElement("div");
+    s.className = "scene " + (sc.bg || "cream");
+    stage.appendChild(s);
+    const els = sc.els.map((e) => {
+      const d = document.createElement("div");
+      d.className = "el " + (e.cls || "");
+      d.style.cssText = `left:${e.x ?? 72}px;top:${e.y}px;width:${e.w ?? 936}px;` + (e.style || "");
+      d.innerHTML = e.html || "";
+      s.appendChild(d);
+      return { e, d };
+    });
+    nodes.push({ sc, s, els });
+  });
+  const FADE = 0.28;
+  window.render = (t) => {
+    document.getElementById("bar").style.width = (1080 * Math.min(1, t / REEL.dur)) + "px";
+    nodes.forEach(({ sc, s, els }) => {
+      const first = sc.start === 0, last = sc.end >= REEL.dur;
+      const fin = first ? 1 : ease((t - sc.start) / FADE);
+      const fout = last ? 1 : 1 - ease((t - sc.end) / FADE);
+      const vis = t >= sc.start - 0.01 && t <= sc.end + FADE;
+      s.style.opacity = vis ? Math.min(fin, fout) : 0;
+      if (!vis) return;
+      const lt = t - sc.start;
+      els.forEach(({ e, d }) => {
+        const p = ease((lt - (e.at || 0)) / 0.45);
+        let tf = `translateY(${(1 - p) * 60}px)`;
+        if (e.kb) tf += ` scale(${1 + 0.07 * Math.min(1, lt / (sc.end - sc.start))})`;
+        d.style.opacity = p;
+        d.style.transform = tf;
+        d.style.transformOrigin = "50% 50%";
+        if (e.type) {
+          const n = Math.max(0, Math.floor((lt - (e.at || 0) - 0.2) * 26));
+          d.querySelector(".typed").textContent = e.type.slice(0, n);
+        }
+        if (e.count) {
+          const k = ease((lt - (e.at || 0)) / 1.0);
+          d.querySelector(".num").textContent = e.count.fmt(e.count.to * k);
+        }
+      });
+    });
+  };
+  render(0);
+</script>
+</body>
+</html>
