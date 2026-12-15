@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ad 4: Stop finding out at the IPO</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  .ad { position: relative; width: 1080px; height: 1350px; padding: 68px 80px 56px; display: flex; flex-direction: column; gap: 26px; background: var(--ink); overflow: hidden; }
+  .ad > *:not(.glow) { position: relative; z-index: 1; }
+  .logo { height: 46px; align-self: flex-start; }
+  h1 { font-size: 124px; line-height: .96; }
+  .sub { font-size: 31px; line-height: 1.38; color: var(--soft); max-width: 880px; }
+  .stage { position: relative; margin: 10px 60px 0 -10px; }
+  .stage .shot { transform: perspective(2000px) rotateX(10deg) rotateZ(-2.5deg); }
+  .stage .sticker { right: -80px; top: -40px; width: 190px; height: 190px; font-size: 23px; }
+  .grow { flex: 1; }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .price { font-family: "Playfair Display"; font-weight: 700; font-size: 72px; line-height: 1; }
+  .price small { font-family: "Inter"; font-size: 28px; font-weight: 500; color: var(--mute); }
+  .price s { font-family: "Inter"; font-size: 34px; color: var(--mute); font-weight: 500; margin-right: 10px; }
+  .terms { font-size: 22px; color: var(--soft); margin-top: 8px; }
+  body.story .ad { height: 1920px; padding: 220px 80px 350px; gap: 36px; }
+  body.story h1 { font-size: 140px; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="glow"></div>
+  <img class="logo" src="../../assets/logo-white.png" alt="Founderscrowds">
+  <h1 class="disp">Stop finding out <i>at the IPO.</i></h1>
+  <p class="sub">Track the top 1,000 private companies and every major round while they're still private.</p>
+  <div class="stage">
+    <img class="shot" src="../../assets/shot-index-top.png" alt="Founderscrowds Private Markets Index">
+    <div class="sticker"><span><b>14</b>day money&#8209;back guarantee</span></div>
+    <div class="cap">Founderscrowds Premium app · preview, sample data</div>
+  </div>
+  <div class="grow"></div>
+  <div class="bar">
+    <div>
+      <div class="price"><s>$220</s>$100<small>/mo</small></div>
+      <div class="terms">Founding rate, locked for life · cancel anytime</div>
+    </div>
+    <div class="btn">Start Premium →</div>
+  </div>
+  <div class="legal">Founderscrowds is a media company, not a broker-dealer or investment adviser. Not investment advice.</div>
+</div>
+<script>if (location.hash === "#story") document.body.classList.add("story");</script>
+</body>
+</html>

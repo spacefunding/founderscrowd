@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ad 6: Chat</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  .ad { position: relative; width: 1080px; height: 1350px; padding: 30px 56px 40px; display: flex; flex-direction: column; gap: 12px; background: #0B0B0B; overflow: hidden; }
+  .head { display: flex; flex-direction: column; align-items: center; gap: 6px; padding-bottom: 12px; border-bottom: 1px solid #222; }
+  .av { width: 70px; height: 70px; border-radius: 50%; background: #3A3A3A; display: flex; align-items: center; justify-content: center; font-size: 38px; font-weight: 600; }
+  .head span { font-size: 26px; color: var(--soft); }
+  .msgs { display: flex; flex-direction: column; gap: 10px; padding-top: 6px; }
+  .m { max-width: 760px; font-size: 33px; line-height: 1.28; padding: 18px 28px; border-radius: 40px; }
+  .l { align-self: flex-start; background: #2A2A2A; color: #fff; border-bottom-left-radius: 12px; }
+  .r { align-self: flex-end; background: var(--orange); color: #141414; border-bottom-right-radius: 12px; font-weight: 500; }
+  .img { align-self: flex-end; width: 440px; padding: 0; background: none; }
+  .img .shot { border-radius: 30px; }
+  .grow { flex: 1; }
+  .cta { display: flex; align-items: center; justify-content: space-between; gap: 20px; background: #1A1916; border: 1px solid #2E2C28; border-radius: 30px; padding: 22px 28px; }
+  .cta img { height: 36px; display: block; margin-bottom: 10px; }
+  .cta .t { font-size: 24px; color: var(--soft); }
+  .cta .btn { font-size: 28px; padding: 22px 32px; }
+  body.story .ad { height: 1920px; padding: 200px 56px 340px; gap: 12px; }
+  body.story .m { font-size: 36px; }
+  body.story .img { width: 520px; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="head"><div class="av">A</div><span>Alex</span></div>
+  <div class="msgs">
+    <div class="m l">how did you hear about that round before it was even news?</div>
+    <div class="m r">the live transactions feed in Founderscrowds</div>
+    <div class="m img"><img class="shot" src="../../assets/shot-live-sector.png" alt="Capital raised by sector, Founderscrowds app (sample data)"></div>
+    <div class="m l">wait. it has an AI analyst too?</div>
+    <div class="m r">yep + a full deal memo every Friday</div>
+    <div class="m l">how much?</div>
+    <div class="m r">$100/mo founding rate, locked for life</div>
+  </div>
+  <div class="grow"></div>
+  <div class="cta">
+    <div>
+      <img src="../../assets/logo-white.png" alt="Founderscrowds">
+      <div class="t">Premium · 14-day money-back guarantee</div>
+    </div>
+    <div class="btn">Start Premium →</div>
+  </div>
+  <div class="legal">Dramatization. App preview shows sample data. Founderscrowds is a media company, not a broker-dealer or investment adviser. Not investment advice.</div>
+</div>
+<script>if (location.hash === "#story") document.body.classList.add("story");</script>
+</body>
+</html>

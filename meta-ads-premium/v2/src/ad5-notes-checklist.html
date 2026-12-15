@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ad 5: Notes-style checklist</title>
+<link rel="stylesheet" href="base.css">
+<style>
+  html, body { background: #FBF8EF; }
+  .ad { position: relative; width: 1080px; height: 1350px; padding: 56px 80px 60px; display: flex; flex-direction: column; gap: 26px; background: #FBF8EF; color: #1B1A17; overflow: hidden; }
+  .top { display: flex; justify-content: space-between; font-size: 32px; color: #C46E1E; font-weight: 500; }
+  .date { text-align: center; font-size: 24px; color: var(--grey); margin-top: 8px; }
+  h1 { font-family: "Inter"; font-weight: 700; font-size: 72px; line-height: 1.1; letter-spacing: -.02em; }
+  ul { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+  li { display: flex; gap: 26px; align-items: center; font-size: 44px; line-height: 1.25; padding: 24px 0; border-bottom: 1.5px solid #E9E3D2; }
+  li .box { flex: none; width: 54px; height: 54px; border-radius: 50%; background: var(--orange); display: flex; align-items: center; justify-content: center; }
+  li s { color: #8C877C; text-decoration-color: #C46E1E; text-decoration-thickness: 3px; }
+  .hand { font-family: "Playfair Display"; font-style: italic; font-size: 52px; color: #C46E1E; transform: rotate(-2deg); margin-top: 6px; }
+  .grow { flex: 1; }
+  .card { background: var(--ink); color: #fff; border-radius: 34px; padding: 34px 38px; display: flex; align-items: center; justify-content: space-between; gap: 24px; box-shadow: 0 26px 60px rgba(0,0,0,.22); }
+  .card img { height: 38px; display: block; margin-bottom: 14px; }
+  .card .p { font-family: "Playfair Display"; font-weight: 700; font-size: 58px; line-height: 1; }
+  .card .p small { font-family: "Inter"; font-size: 26px; font-weight: 500; color: var(--mute); }
+  .card .t { font-size: 21px; color: var(--soft); margin-top: 8px; }
+  .legal { color: var(--grey); }
+  body.story .ad { height: 1920px; padding: 230px 80px 360px; gap: 34px; }
+  body.story h1 { font-size: 76px; }
+  body.story li { font-size: 46px; padding: 24px 0; }
+</style>
+</head>
+<body>
+<div class="ad">
+  <div class="top"><span>‹ All notes</span><span>Done</span></div>
+  <div class="date">Today, 7:42 AM</div>
+  <h1>Before I put money into a private deal:</h1>
+  <ul>
+    <li><span class="box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><s>Find it in the Private Markets Index</s></li>
+    <li><span class="box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><s>Check the latest rounds &amp; secondaries</s></li>
+    <li><span class="box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><s>Ask the AI analyst about the risks</s></li>
+    <li><span class="box"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><s>Read the Friday Investment Memo</s></li>
+  </ul>
+  <div class="hand">All four, one app.</div>
+  <div class="grow"></div>
+  <div class="card">
+    <div>
+      <img src="../../assets/logo-white.png" alt="Founderscrowds">
+      <div class="p">$100<small>/mo founding rate</small></div>
+      <div class="t">Locked for life · 14-day money-back guarantee</div>
+    </div>
+    <div class="btn">Start Premium →</div>
+  </div>
+  <div class="legal">Founderscrowds is a media company, not a broker-dealer or investment adviser. Not investment advice.</div>
+</div>
+<script>if (location.hash === "#story") document.body.classList.add("story");</script>
+</body>
+</html>
