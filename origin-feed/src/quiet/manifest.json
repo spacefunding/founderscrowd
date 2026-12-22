@@ -1,0 +1,452 @@
+{
+ "feed": [
+  {
+   "n": 1,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q01",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q02",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "carousel",
+   "files": [
+    {
+     "name": "q03-1",
+     "h": 1350
+    },
+    {
+     "name": "q03-2",
+     "h": 1350
+    },
+    {
+     "name": "q03-3",
+     "h": 1350
+    },
+    {
+     "name": "q03-4",
+     "h": 1350
+    },
+    {
+     "name": "q03-5",
+     "h": 1350
+    },
+    {
+     "name": "q03-6",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "reel",
+   "files": [
+    {
+     "name": "q04-reel-cover",
+     "h": 1920
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q05",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q06",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "kind": "carousel",
+   "files": [
+    {
+     "name": "q07-1",
+     "h": 1350
+    },
+    {
+     "name": "q07-2",
+     "h": 1350
+    },
+    {
+     "name": "q07-3",
+     "h": 1350
+    },
+    {
+     "name": "q07-4",
+     "h": 1350
+    },
+    {
+     "name": "q07-5",
+     "h": 1350
+    },
+    {
+     "name": "q07-6",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q08",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q09",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q10",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "kind": "reel",
+   "files": [
+    {
+     "name": "q11-reel-cover",
+     "h": 1920
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q12",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q13",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "kind": "carousel",
+   "files": [
+    {
+     "name": "q14-1",
+     "h": 1350
+    },
+    {
+     "name": "q14-2",
+     "h": 1350
+    },
+    {
+     "name": "q14-3",
+     "h": 1350
+    },
+    {
+     "name": "q14-4",
+     "h": 1350
+    },
+    {
+     "name": "q14-5",
+     "h": 1350
+    },
+    {
+     "name": "q14-6",
+     "h": 1350
+    },
+    {
+     "name": "q14-7",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q15",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q16",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q17",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "kind": "reel",
+   "files": [
+    {
+     "name": "q18-reel-cover",
+     "h": 1920
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q19",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q20",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q21",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "kind": "carousel",
+   "files": [
+    {
+     "name": "q22-1",
+     "h": 1350
+    },
+    {
+     "name": "q22-2",
+     "h": 1350
+    },
+    {
+     "name": "q22-3",
+     "h": 1350
+    },
+    {
+     "name": "q22-4",
+     "h": 1350
+    },
+    {
+     "name": "q22-5",
+     "h": 1350
+    },
+    {
+     "name": "q22-6",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q23",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q24",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "kind": "reel",
+   "files": [
+    {
+     "name": "q25-reel-cover",
+     "h": 1920
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q26",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q27",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q28",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "kind": "carousel",
+   "files": [
+    {
+     "name": "q29-1",
+     "h": 1350
+    },
+    {
+     "name": "q29-2",
+     "h": 1350
+    },
+    {
+     "name": "q29-3",
+     "h": 1350
+    },
+    {
+     "name": "q29-4",
+     "h": 1350
+    },
+    {
+     "name": "q29-5",
+     "h": 1350
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "kind": "single",
+   "files": [
+    {
+     "name": "q30",
+     "h": 1350
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "name": "s1-poll",
+   "h": 1920
+  },
+  {
+   "name": "s2-review",
+   "h": 1920
+  },
+  {
+   "name": "s3-this-or-that",
+   "h": 1920
+  },
+  {
+   "name": "s4-founding",
+   "h": 1920
+  },
+  {
+   "name": "s5-getting-here",
+   "h": 1920
+  },
+  {
+   "name": "s6-night",
+   "h": 1920
+  }
+ ],
+ "highlights": [
+  {
+   "name": "hl-villas",
+   "h": 1920
+  },
+  {
+   "name": "hl-inside",
+   "h": 1920
+  },
+  {
+   "name": "hl-guests",
+   "h": 1920
+  },
+  {
+   "name": "hl-getting-here",
+   "h": 1920
+  },
+  {
+   "name": "hl-reserve",
+   "h": 1920
+  }
+ ]
+}
